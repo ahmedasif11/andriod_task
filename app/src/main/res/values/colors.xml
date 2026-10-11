@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="stone">#FFF4F1EC</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="ink">#FF1F4D3A</color>
+    <color name="ink_pressed">#FF16382A</color>
+    <color name="mist">#FFE7E2DA</color>
+    <color name="title">#FF1C1A17</color>
+    <color name="muted">#FF6B6560</color>
+    <color name="line">#FFE4DFD6</color>
+</resources>

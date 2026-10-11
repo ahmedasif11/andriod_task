@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">North</string>
+    <string name="splash_tagline">A clear record of the day</string>
+    <string name="splash_logo_description">North logo</string>
+    <string name="login_title">Welcome back</string>
+    <string name="login_subtitle">Sign in to continue</string>
+    <string name="hint_email">Email</string>
+    <string name="hint_password">Password</string>
+    <string name="login_button">Log in</string>
+    <string name="login_no_account">Don\'t have an account?</string>
+    <string name="login_sign_up">Sign up</string>
+    <string name="home_hello">Hello, %1$s</string>
+    <string name="home_hello_plain">Hello</string>
+    <string name="signup_title">Create account</string>
+    <string name="signup_subtitle">Start a clear record</string>
+    <string name="hint_name">Name</string>
+    <string name="hint_confirm_password">Confirm password</string>
+    <string name="signup_button">Sign up</string>
+    <string name="signup_or">or</string>
+    <string name="continue_google">Continue with Google</string>
+    <string name="signup_have_account">Already have an account?</string>
+    <string name="signup_log_in">Log in</string>
+    <string name="passwords_do_not_match">Passwords do not match</string>
+    <string name="google_not_connected">Google sign-up is not connected yet.</string>
+</resources>

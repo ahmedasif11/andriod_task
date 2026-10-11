@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- One N. Kept inside the center so circle and squircle masks do not crop it. -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M36,76 L36,32 L72,76 L72,32"
+        android:strokeWidth="8"
+        android:strokeColor="@color/ink"
+        android:strokeLineCap="square"
+        android:strokeLineJoin="miter" />
+</vector>
