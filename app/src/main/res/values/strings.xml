@@ -7,6 +7,7 @@
     <string name="hint_email">Email</string>
     <string name="hint_password">Password</string>
     <string name="login_button">Log in</string>
+    <string name="login_with_google">Log in with Google</string>
     <string name="login_no_account">Don\'t have an account?</string>
     <string name="login_sign_up">Sign up</string>
     <string name="home_hello">Hello, %1$s</string>
@@ -22,4 +23,6 @@
     <string name="signup_log_in">Log in</string>
     <string name="passwords_do_not_match">Passwords do not match</string>
     <string name="google_not_connected">Google sign-up is not connected yet.</string>
+    <string name="google_sign_in_failed">Google sign-in failed</string>
+    <string name="logout_button">Log out</string>
 </resources>

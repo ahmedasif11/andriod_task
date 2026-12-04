@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "41933829072",
+    "project_id": "bloom-3f38d",
+    "storage_bucket": "bloom-3f38d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:41933829072:android:15fed216cca383b81d3fd5",
+        "android_client_info": {
+          "package_name": "com.example.firstapplication"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "41933829072-b71iar2pt8j4laf6gjmd44l7o0h48g5h.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.firstapplication",
+            "certificate_hash": "248b08aac69cf3e022e4e150db0bcb43e922bb33"
+          }
+        },
+        {
+          "client_id": "41933829072-6sphojiok907envvsgloff5vuftjbfnu.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDTm-wmY_Zvpb8xX0wgvLCCkF_9XXkIY00"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "41933829072-6sphojiok907envvsgloff5vuftjbfnu.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

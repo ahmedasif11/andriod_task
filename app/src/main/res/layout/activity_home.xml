@@ -24,4 +24,16 @@
         android:textColor="@color/title"
         android:textSize="28sp" />
 
+    <Button
+        android:id="@+id/logoutButton"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:layout_marginTop="24dp"
+        android:background="@drawable/bg_button"
+        android:stateListAnimator="@null"
+        android:text="@string/logout_button"
+        android:textAllCaps="false"
+        android:textColor="@color/white"
+        android:textSize="16sp" />
+
 </LinearLayout>

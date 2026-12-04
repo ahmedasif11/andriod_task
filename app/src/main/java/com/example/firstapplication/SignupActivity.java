@@ -49,10 +49,7 @@ public class SignupActivity extends Activity {
         googleButton.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View v) {
-                Log.d("NorthSignup", "Google button clicked");
-                Intent home = new Intent(SignupActivity.this, HomeActivity.class);
-                home.putExtra("name", nameInput.getText().toString().trim());
-                startActivity(home);
+                GoogleSignIn.start(SignupActivity.this);
             }
         });
 

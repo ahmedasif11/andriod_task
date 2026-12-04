@@ -34,8 +34,7 @@ public class LoginActivity extends Activity {
         googleButton.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View v) {
-                Log.d("NorthLogin", "Google button clicked");
-                openHome(nameFromEmail(emailInput.getText().toString()));
+                GoogleSignIn.start(LoginActivity.this);
             }
         });
 

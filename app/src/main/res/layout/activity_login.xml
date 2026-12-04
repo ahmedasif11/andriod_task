@@ -104,7 +104,7 @@
             android:clickable="true"
             android:focusable="true"
             android:gravity="center"
-            android:text="@string/continue_google"
+            android:text="@string/login_with_google"
             android:textColor="@color/title"
             android:textSize="16sp" />
 
